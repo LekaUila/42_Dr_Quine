@@ -6,7 +6,7 @@
 #    By: Leka Uïla <liam.flandrinck.58@gmail.com    +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/19 12:51:24 by Leka Uïla         #+#    #+#              #
-#    Updated: 2026/12/19 14:47:40 by Leka Uïla        ###   ########.fr        #
+#    Updated: 2026/12/19 16:13:35 by Leka Uïla        ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -56,6 +56,7 @@ ${NAME}:	${PO}
 
 clean :
 			rm -f ${PO} 
+			rm -f ${NAME}_kid.c
 
 fclean :	clean
 			rm -f ${NAME}
