@@ -6,16 +6,16 @@
 #    By: Leka Uïla <liam.flandrinck.58@gmail.com    +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/19 12:51:24 by Leka Uïla         #+#    #+#              #
-#    Updated: 2026/12/19 14:47:40 by Leka Uïla        ###   ########.fr        #
+#    Updated: 2026/12/19 16:29:38 by Leka Uïla        ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
 
-SRC 		= Grace.c
+SRC 		= Sully.c
 
 
 
-NAME 		= Grace
+NAME 		= Sully
 PO 			= ${SRC:.c=.o}
 MAKEFLAGS	= --no-print-directory
 
@@ -55,6 +55,7 @@ ${NAME}:	${PO}
 			gcc  -Wall -Wextra -Werror -g ${PO} -o ${NAME}
 
 clean :
+			rm -f ${NAME}_*
 			rm -f ${PO} 
 
 fclean :	clean
